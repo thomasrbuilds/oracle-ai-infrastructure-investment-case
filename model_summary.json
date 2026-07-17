@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "data_cutoff": "2026-07-17",
+    "model": "FY2030 EPS x terminal P/E with flat dividends",
+    "warning": "Illustrative analysis, not investment advice or a prediction."
+  },
+  "valuation_at_115": {
+    "share_price": 115.0,
+    "market_cap_b": 331.25,
+    "enterprise_value_before_uncommenced_leases_b": 428.9,
+    "gaap_pe_fy2026": 19.73,
+    "underlying_non_gaap_pe_fy2026": 16.84,
+    "management_guidance_pe_fy2027": 14.29,
+    "price_to_sales_fy2026": 4.92,
+    "price_to_sales_fy2027_guidance": 3.68,
+    "dividend_yield_percent": 1.74,
+    "net_debt_b": 97.65
+  },
+  "valuation_at_market_snapshot": {
+    "share_price": 124.21,
+    "market_cap_b": 357.78,
+    "enterprise_value_before_uncommenced_leases_b": 455.43,
+    "gaap_pe_fy2026": 21.31,
+    "underlying_non_gaap_pe_fy2026": 18.19,
+    "management_guidance_pe_fy2027": 15.43,
+    "price_to_sales_fy2026": 5.31,
+    "price_to_sales_fy2027_guidance": 3.98,
+    "dividend_yield_percent": 1.61,
+    "net_debt_b": 97.65
+  },
+  "financing_dilution_at_115": {
+    "assumed_atm_issuance_price": 115.0,
+    "atm_new_shares_millions": 173.91,
+    "atm_new_shares_as_percent_of_current": 6.04,
+    "atm_post_money_dilution_percent": 5.69,
+    "preferred_minimum_new_shares_millions": 24.99,
+    "preferred_maximum_new_shares_millions": 31.24,
+    "combined_max_new_shares_millions": 205.15,
+    "combined_max_new_shares_as_percent_of_current": 7.12
+  },
+  "scenarios_at_115": [
+    {
+      "scenario": "Bear",
+      "probability_weight": 0.3,
+      "fy2030_revenue_b": 125,
+      "fy2030_eps": 9.0,
+      "terminal_pe": 11.0,
+      "terminal_price": 99.0,
+      "assumed_dividends_received": 8.0,
+      "annualized_total_return_percent": -1.79,
+      "description": "Capacity comes online slowly, margins stay compressed and concentration/funding risk limits the multiple."
+    },
+    {
+      "scenario": "Base",
+      "probability_weight": 0.5,
+      "fy2030_revenue_b": 175,
+      "fy2030_eps": 15.0,
+      "terminal_pe": 15.0,
+      "terminal_price": 225.0,
+      "assumed_dividends_received": 8.0,
+      "annualized_total_return_percent": 19.31,
+      "description": "FY2027 guidance is achieved, OCI scales, but dilution, interest and depreciation keep results below management's FY2030 ambition."
+    },
+    {
+      "scenario": "Bull",
+      "probability_weight": 0.2,
+      "fy2030_revenue_b": 225,
+      "fy2030_eps": 21.0,
+      "terminal_pe": 17.0,
+      "terminal_price": 357.0,
+      "assumed_dividends_received": 8.0,
+      "annualized_total_return_percent": 33.47,
+      "description": "Oracle substantially delivers its October 2025 FY2030 ambition and earns a durable growth multiple."
+    }
+  ],
+  "scenarios_at_market_snapshot": [
+    {
+      "scenario": "Bear",
+      "probability_weight": 0.3,
+      "fy2030_revenue_b": 125,
+      "fy2030_eps": 9.0,
+      "terminal_pe": 11.0,
+      "terminal_price": 99.0,
+      "assumed_dividends_received": 8.0,
+      "annualized_total_return_percent": -3.66,
+      "description": "Capacity comes online slowly, margins stay compressed and concentration/funding risk limits the multiple."
+    },
+    {
+      "scenario": "Base",
+      "probability_weight": 0.5,
+      "fy2030_revenue_b": 175,
+      "fy2030_eps": 15.0,
+      "terminal_pe": 15.0,
+      "terminal_price": 225.0,
+      "assumed_dividends_received": 8.0,
+      "annualized_total_return_percent": 17.03,
+      "description": "FY2027 guidance is achieved, OCI scales, but dilution, interest and depreciation keep results below management's FY2030 ambition."
+    },
+    {
+      "scenario": "Bull",
+      "probability_weight": 0.2,
+      "fy2030_revenue_b": 225,
+      "fy2030_eps": 21.0,
+      "terminal_pe": 17.0,
+      "terminal_price": 357.0,
+      "assumed_dividends_received": 8.0,
+      "annualized_total_return_percent": 30.93,
+      "description": "Oracle substantially delivers its October 2025 FY2030 ambition and earns a durable growth multiple."
+    }
+  ],
+  "probability_weighted_terminal_price": 213.6,
+  "base_case_entry_price_for_15_percent_return": 133.22,
+  "base_case_entry_price_for_20_percent_return": 112.36,
+  "sensitivity": {
+    "eps": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22
+    ],
+    "pe": [
+      10,
+      12,
+      14,
+      16,
+      18
+    ],
+    "terminal_prices": [
+      [
+        80,
+        96,
+        112,
+        128,
+        144
+      ],
+      [
+        100,
+        120,
+        140,
+        160,
+        180
+      ],
+      [
+        120,
+        144,
+        168,
+        192,
+        216
+      ],
+      [
+        140,
+        168,
+        196,
+        224,
+        252
+      ],
+      [
+        160,
+        192,
+        224,
+        256,
+        288
+      ],
+      [
+        180,
+        216,
+        252,
+        288,
+        324
+      ],
+      [
+        200,
+        240,
+        280,
+        320,
+        360
+      ],
+      [
+        220,
+        264,
+        308,
+        352,
+        396
+      ]
+    ]
+  },
+  "illustrative_scale_plan": [
+    {
+      "stage": "Probe",
+      "allocation_percent": 10,
+      "zone_low": 120,
+      "zone_high": 125,
+      "condition": "Optional small position only; weekly trend remains damaged."
+    },
+    {
+      "stage": "First support",
+      "allocation_percent": 20,
+      "zone_low": 112,
+      "zone_high": 116,
+      "condition": "Recheck thesis and financing news before adding."
+    },
+    {
+      "stage": "Major support",
+      "allocation_percent": 30,
+      "zone_low": 102,
+      "zone_high": 107,
+      "condition": "Add only if fundamentals remain intact; never average down mechanically."
+    },
+    {
+      "stage": "Capitulation reserve",
+      "allocation_percent": 20,
+      "zone_low": 92,
+      "zone_high": 97,
+      "condition": "Reserved for broad risk-off or a false breakdown, not company-specific thesis failure."
+    },
+    {
+      "stage": "Confirmation reserve",
+      "allocation_percent": 20,
+      "zone_low": 135,
+      "zone_high": 145,
+      "condition": "Deploy after a weekly base/reclaim, even if the price is higher."
+    }
+  ],
+  "thesis_invalidation_checks": [
+    "FY2027 revenue guidance is materially reduced without an offsetting fall in capex.",
+    "OCI growth decelerates sharply before the new capacity reaches stable utilization.",
+    "OpenAI or another major counterparty restructures, delays or fails to fund commitments.",
+    "Investment-grade status is lost or financing costs rise enough to impair project returns.",
+    "Equity issuance materially exceeds the disclosed $20 billion ATM without superior per-share economics.",
+    "Management cannot demonstrate a credible path back to positive free cash flow after the buildout."
+  ]
+}

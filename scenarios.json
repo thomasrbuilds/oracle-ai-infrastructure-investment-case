@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "description": "Illustrative FY2027-FY2030 scenarios for Oracle. These are analyst assumptions, not predictions.",
+    "as_of": "2026-07-17",
+    "currency": "USD",
+    "financial_units": "USD billions except EPS, multiples, prices and percentages"
+  },
+  "valuation": {
+    "reference_entry_price": 115.0,
+    "market_snapshot_price": 124.21,
+    "holding_period_years": 4,
+    "annual_dividend_per_share": 2.0,
+    "scenarios": {
+      "Bear": {
+        "probability_weight": 0.30,
+        "revenue": {"FY2027": 82, "FY2028": 100, "FY2029": 115, "FY2030": 125},
+        "eps": {"FY2027": 7.20, "FY2028": 7.80, "FY2029": 8.40, "FY2030": 9.00},
+        "terminal_pe": 11.0,
+        "description": "Capacity comes online slowly, margins stay compressed and concentration/funding risk limits the multiple."
+      },
+      "Base": {
+        "probability_weight": 0.50,
+        "revenue": {"FY2027": 90, "FY2028": 120, "FY2029": 150, "FY2030": 175},
+        "eps": {"FY2027": 8.05, "FY2028": 10.20, "FY2029": 12.80, "FY2030": 15.00},
+        "terminal_pe": 15.0,
+        "description": "FY2027 guidance is achieved, OCI scales, but dilution, interest and depreciation keep results below management's FY2030 ambition."
+      },
+      "Bull": {
+        "probability_weight": 0.20,
+        "revenue": {"FY2027": 92, "FY2028": 135, "FY2029": 183, "FY2030": 225},
+        "eps": {"FY2027": 8.40, "FY2028": 12.00, "FY2029": 16.00, "FY2030": 21.00},
+        "terminal_pe": 17.0,
+        "description": "Oracle substantially delivers its October 2025 FY2030 ambition and earns a durable growth multiple."
+      }
+    }
+  },
+  "illustrative_scale_plan": [
+    {
+      "stage": "Probe",
+      "allocation_percent": 10,
+      "zone_low": 120,
+      "zone_high": 125,
+      "condition": "Optional small position only; weekly trend remains damaged."
+    },
+    {
+      "stage": "First support",
+      "allocation_percent": 20,
+      "zone_low": 112,
+      "zone_high": 116,
+      "condition": "Recheck thesis and financing news before adding."
+    },
+    {
+      "stage": "Major support",
+      "allocation_percent": 30,
+      "zone_low": 102,
+      "zone_high": 107,
+      "condition": "Add only if fundamentals remain intact; never average down mechanically."
+    },
+    {
+      "stage": "Capitulation reserve",
+      "allocation_percent": 20,
+      "zone_low": 92,
+      "zone_high": 97,
+      "condition": "Reserved for broad risk-off or a false breakdown, not company-specific thesis failure."
+    },
+    {
+      "stage": "Confirmation reserve",
+      "allocation_percent": 20,
+      "zone_low": 135,
+      "zone_high": 145,
+      "condition": "Deploy after a weekly base/reclaim, even if the price is higher."
+    }
+  ],
+  "thesis_invalidation_checks": [
+    "FY2027 revenue guidance is materially reduced without an offsetting fall in capex.",
+    "OCI growth decelerates sharply before the new capacity reaches stable utilization.",
+    "OpenAI or another major counterparty restructures, delays or fails to fund commitments.",
+    "Investment-grade status is lost or financing costs rise enough to impair project returns.",
+    "Equity issuance materially exceeds the disclosed $20 billion ATM without superior per-share economics.",
+    "Management cannot demonstrate a credible path back to positive free cash flow after the buildout."
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "metadata": {
+    "company": "Oracle Corporation",
+    "ticker": "ORCL",
+    "currency": "USD",
+    "financial_units": "USD millions unless otherwise stated",
+    "fiscal_year_end": "May 31",
+    "data_cutoff": "2026-07-17",
+    "reported_vs_estimated": "Historical financials are reported. FY2027 guidance is management guidance. FY2030 scenarios are analyst assumptions unless explicitly labeled as management targets."
+  },
+  "historical": {
+    "FY2024": {
+      "total_revenue": 52961,
+      "cloud_applications_revenue": 12934,
+      "cloud_infrastructure_revenue": 6840,
+      "software_revenue": 24690,
+      "hardware_revenue": 3066,
+      "services_revenue": 5431,
+      "operating_income_gaap": 15353,
+      "net_income_gaap": 10467,
+      "net_income_available_to_common": 10467,
+      "diluted_eps_gaap": 3.71,
+      "interest_expense": 3514,
+      "stock_based_compensation": 3974,
+      "depreciation": 3129,
+      "operating_cash_flow": 18673,
+      "capital_expenditures": 6866,
+      "free_cash_flow": 11807
+    },
+    "FY2025": {
+      "total_revenue": 57399,
+      "cloud_applications_revenue": 14272,
+      "cloud_infrastructure_revenue": 10234,
+      "software_revenue": 24724,
+      "hardware_revenue": 2936,
+      "services_revenue": 5233,
+      "operating_income_gaap": 17678,
+      "net_income_gaap": 12443,
+      "net_income_available_to_common": 12443,
+      "diluted_eps_gaap": 4.34,
+      "interest_expense": 3578,
+      "stock_based_compensation": 4674,
+      "depreciation": 3867,
+      "operating_cash_flow": 20821,
+      "capital_expenditures": 21215,
+      "free_cash_flow": -394
+    },
+    "FY2026": {
+      "total_revenue": 67357,
+      "cloud_applications_revenue": 15888,
+      "cloud_infrastructure_revenue": 18101,
+      "software_revenue": 24541,
+      "hardware_revenue": 3084,
+      "services_revenue": 5743,
+      "operating_income_gaap": 20606,
+      "net_income_gaap": 17087,
+      "net_income_available_to_common": 16984,
+      "diluted_eps_gaap": 5.83,
+      "diluted_eps_non_gaap_headline": 7.63,
+      "diluted_eps_non_gaap_underlying": 6.83,
+      "interest_expense": 4599,
+      "stock_based_compensation": 4811,
+      "depreciation": 7623,
+      "operating_cash_flow": 31977,
+      "customer_prepayments_with_financing_component": 4592,
+      "capital_expenditures": 55663,
+      "free_cash_flow": -23686
+    }
+  },
+  "balance_sheet": {
+    "FY2025": {
+      "cash_and_marketable_securities": 11203,
+      "total_borrowings": 92568,
+      "net_debt": 81365,
+      "property_plant_and_equipment_net": 43522,
+      "goodwill": 62207,
+      "total_assets": 168361,
+      "stockholders_equity": 20969,
+      "remaining_performance_obligations": 138000
+    },
+    "FY2026": {
+      "cash_and_marketable_securities": 31894,
+      "total_borrowings": 129541,
+      "net_debt": 97647,
+      "property_plant_and_equipment_net": 99957,
+      "goodwill": 62261,
+      "total_assets": 261759,
+      "stockholders_equity": 43056,
+      "remaining_performance_obligations": 638000,
+      "common_shares_outstanding_millions": 2880.471,
+      "diluted_weighted_average_shares_millions": 2914
+    }
+  },
+  "capital_commitments": {
+    "operating_lease_liability": 30190,
+    "finance_lease_liability": 7701,
+    "additional_uncommenced_data_center_leases": 260000,
+    "unconditional_purchase_obligations": 13309,
+    "subsequent_cloud_infrastructure_purchase_commitments": 19000,
+    "undrawn_revolver": 10000,
+    "debt_maturities": {
+      "FY2027": 7210,
+      "FY2028": 10145,
+      "FY2029": 5500,
+      "FY2030": 7250,
+      "FY2031": 9750,
+      "Thereafter": 90250
+    },
+    "preferred_stock": {
+      "liquidation_preference": 5000,
+      "annual_dividend_rate_percent": 6.5,
+      "mandatory_conversion_date": "2029-01-15",
+      "minimum_common_shares_on_conversion_millions": 24.99063,
+      "maximum_common_shares_on_conversion_millions": 31.238285
+    },
+    "atm_common_equity_program": 20000
+  },
+  "rpo_recognition_schedule_percent": {
+    "next_12_months": 12,
+    "months_13_to_36": 34,
+    "months_37_to_60": 34,
+    "thereafter": 20
+  },
+  "management_guidance": {
+    "FY2027": {
+      "total_revenue": 90000,
+      "non_gaap_eps": 8.05,
+      "q1_total_revenue_growth_percent_low": 27,
+      "q1_total_revenue_growth_percent_high": 29,
+      "q1_cloud_revenue_growth_percent_low": 58,
+      "q1_cloud_revenue_growth_percent_high": 64,
+      "planned_debt_and_equity_financing": 40000,
+      "atm_equity_component": 20000,
+      "net_capex_indication": 70000,
+      "reported_gross_capex_low": 90000,
+      "reported_gross_capex_high": 95000,
+      "reported_customer_reimbursements_low": 20000,
+      "reported_customer_reimbursements_high": 25000
+    },
+    "FY2030_management_ambition": {
+      "total_revenue": 225000,
+      "oci_revenue": 166000,
+      "adjusted_eps": 21.0,
+      "classification": "Management ambition reported at the October 2025 Financial Analyst Meeting; used only as the bull-case anchor."
+    }
+  },
+  "market_snapshot": {
+    "as_of": "2026-07-16 close",
+    "share_price": 124.21,
+    "daily_change_percent": -6.21,
+    "intraday_high": 135.30,
+    "intraday_low": 123.50,
+    "volume_shares": 54780940,
+    "all_time_high": 345.72,
+    "annual_common_dividend_per_share": 2.0
+  },
+  "technical_snapshot": {
+    "timeframe": "weekly",
+    "pattern": "Head-and-shoulders candidate with a neckline break",
+    "left_shoulder_zone": [190, 200],
+    "head": 345.72,
+    "right_shoulder_zone": [210, 220],
+    "neckline_zone": [135, 145],
+    "support_zones": [[112, 116], [102, 107], [92, 97]],
+    "risk_reduction_reclaim_zone": [140, 145],
+    "note": "Zones are manually interpreted from the user-provided weekly chart. They are not exchange-sourced OHLC data and should not be treated as precise signals."
+  },
+  "sources": {
+    "oracle_fy2026_10k": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001341439/0723dfa7-be5f-4227-9da6-eff3cce376a8.pdf",
+    "oracle_fy2026_results": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx",
+    "oracle_fy2027_capex_secondary": "https://www.reuters.com/business/retail-consumer/oracle-shares-slide-hefty-ai-spending-debt-plans-spook-investors-2026-06-11/",
+    "oracle_fy2030_targets_secondary": "https://www.reuters.com/technology/oracle-expects-cloud-infrastructure-revenue-be-166-bln-fy30-2025-10-16/",
+    "openai_stargate": "https://openai.com/index/announcing-the-stargate-project/",
+    "openai_oracle_4_5gw": "https://openai.com/index/stargate-advances-with-partnership-with-oracle/",
+    "openai_2026_funding": "https://openai.com/index/accelerating-the-next-phase-ai/",
+    "openai_oracle_contract_secondary": "https://www.reuters.com/technology/openai-oracle-sign-300-billion-computing-deal-wsj-reports-2025-09-10/",
+    "sp_credit_rating": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3592347"
+  }
+}

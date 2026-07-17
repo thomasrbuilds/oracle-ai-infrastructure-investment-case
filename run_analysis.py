@@ -6,8 +6,8 @@ import argparse
 import json
 from pathlib import Path
 
-from src.generate_charts import CHART_DIR, generate_all
-from src.orcl_model import OUTPUT_PATH, ROOT, write_summary
+from generate_charts import CHART_DIR, generate_all
+from orcl_model import OUTPUT_PATH, ROOT, write_summary
 
 
 EXPECTED_CHARTS = {

@@ -4,8 +4,8 @@ all:
 	python run_analysis.py --check
 
 test:
-	python -m unittest discover -s tests -v
+	python -m unittest -v test_model.py
 
 clean:
-	find charts -maxdepth 1 -type f -name '*.png' -delete
-	find outputs -maxdepth 1 -type f -name '*.json' -delete
+	find . -maxdepth 1 -type f -name '*.png' -delete
+	rm -f model_summary.json
